@@ -525,3 +525,9 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .r-row[id]{scroll-margin-top:90px}
 @media (max-width:1020px){.pr-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:640px){.pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* absorbent core: three grades in plain words */
+.lay-list .core-t{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:.86rem}
+.lay-list .core-t th{text-align:left;font-weight:600;color:var(--ink-3);font-size:.76rem;text-transform:uppercase;letter-spacing:.04em;padding:4px 8px 4px 0;border-bottom:1px solid var(--line)}
+.lay-list .core-t td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
+.lay-list .core-t td small{color:var(--ink-3)}
+.lay-list .core-note{display:block;color:var(--ink-3);font-size:.78rem;line-height:1.5}
