@@ -525,14 +525,15 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .r-row[id]{scroll-margin-top:90px}
 @media (max-width:1020px){.pr-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:640px){.pr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-/* absorbent core: example pad, two factors, aligned rows without table lines */
-.lay-list .core-lead{display:block;margin:2px 0 8px}
-.lay-list .core-g{display:grid;grid-template-columns:auto auto 1fr;column-gap:18px;row-gap:5px;margin:0 0 8px;font-size:.88rem}
-.lay-list .cg-h{grid-column:1/-1;margin-top:8px;font-weight:600;color:var(--brand-deep);font-size:.84rem}
-.lay-list .cg-h:first-child{margin-top:0}
-.lay-list .cg-r{display:contents}
-.lay-list .cg-r b{font-weight:600;color:var(--ink);padding-left:14px}
-.lay-list .cg-r i{font-style:normal;color:var(--ink-3);white-space:nowrap}
+/* absorbent core: two charts as aligned rows, no grid lines */
+.lay-list .core-lead{display:block;margin:2px 0 8px;font-weight:600;color:var(--ink)}
+.lay-list .core-g{display:grid;grid-template-columns:auto auto auto 1fr;column-gap:22px;row-gap:6px;margin:0 0 16px;font-size:.88rem}
+.lay-list .cg-th,.lay-list .cg-r{display:contents}
+.lay-list .cg-th>*{font-style:normal;font-weight:600;font-size:.76rem;color:var(--brand-deep);padding-bottom:2px}
+.lay-list .cg-r b{font-weight:600;color:var(--ink)}
+.lay-list .cg-r i{font-style:normal;color:var(--ink-2);text-align:center;white-space:nowrap}
+.lay-list .cg-th i{text-align:center}
+.lay-list .cg-gap>*{padding-top:14px}
 .lay-list .cg-r em{font-style:normal;color:var(--ink-2)}
 .lay-list .core-note{display:block;color:var(--ink-3);font-size:.8rem;line-height:1.55}
-@media (max-width:640px){.lay-list .core-g{grid-template-columns:auto 1fr}.lay-list .cg-r i{display:none}}
+@media (max-width:640px){.lay-list .core-g{column-gap:12px;font-size:.82rem}}
