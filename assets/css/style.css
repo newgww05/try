@@ -539,3 +539,13 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 @media (max-width:640px){.spec-t .core-g{column-gap:12px;font-size:.82rem}}
 .spec-t th.core-th{border-bottom:0;padding-bottom:2px}
 .spec-t td.core-td{padding-top:4px}
+/* absorbent core: one-line summary; a click opens the charts in a full-width row below */
+.spec-t .core-row{display:none}
+.spec-t .core-row.on,.spec-t tr:has(details[open])+.core-row{display:table-row}
+.core-more summary{cursor:pointer;list-style:none}
+.core-more summary::-webkit-details-marker{display:none}
+.core-more .cm-open,.core-more .cm-close{display:inline-block;margin-left:6px;color:var(--brand);font-weight:600;white-space:nowrap}
+.core-more .cm-open::after{content:" ▾"}.core-more .cm-close::after{content:" ▴"}
+.core-more .cm-close,.core-more[open] .cm-open{display:none}
+.core-more[open] .cm-close{display:inline-block}
+.spec-t tr:has(details[open]) td,.spec-t tr:has(details[open]) th{border-bottom:0}

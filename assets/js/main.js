@@ -143,3 +143,11 @@
   document.addEventListener('click', function (e) { if (!dd.contains(e.target)) set(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
 })();
+
+// Product range: the absorbent-core summary opens its charts in the full-width row below
+document.querySelectorAll('.core-more').forEach(function (d) {
+  d.addEventListener('toggle', function () {
+    var row = d.closest('tr') && d.closest('tr').nextElementSibling;
+    if (row && row.classList.contains('core-row')) row.classList.toggle('on', d.open);
+  });
+});
