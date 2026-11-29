@@ -561,3 +561,8 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
   background:linear-gradient(90deg,rgba(251,248,243,.55),rgba(251,248,243,0) 12%,rgba(251,248,243,0) 88%,rgba(251,248,243,.55))}
 .page-banner .img-no{top:auto;bottom:16%;left:auto;right:12px;z-index:2}
 @media (max-width:640px){.page-banner::after{height:18%}.page-banner .img-n::after{display:none}}
+.pr-grid.c4{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.pr-grid.c4 .pr-cell img{aspect-ratio:4/3;object-fit:cover}
+.pr-grid.c4 .pr-cell figcaption{font-size:.92rem;padding:10px 10px 12px}
+.pr-grid.c4 .pr-cell figcaption b{font-size:.8rem;margin-bottom:2px}
+@media (max-width:900px){.pr-grid.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
