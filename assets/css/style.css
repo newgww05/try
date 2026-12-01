@@ -580,3 +580,6 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .fl-who>div:last-child b{color:var(--brand)}
 .fl-who span{font-size:.92rem;color:var(--ink)}
 @media (max-width:640px){.fl-step{grid-template-columns:40px minmax(0,1fr);gap:12px}.fl-no{width:40px;height:40px;font-size:.85rem}.flow::before{left:19px}.fl-who{grid-template-columns:1fr}}
+/* order process picture (served from R2: img.velcura.top/home/order-process.webp) */
+.flow-pic{margin:26px 0 0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.flow-pic img{display:block;width:100%;height:auto}
