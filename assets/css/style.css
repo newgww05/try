@@ -580,6 +580,12 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .fl-who>div:last-child b{color:var(--brand)}
 .fl-who span{font-size:.92rem;color:var(--ink)}
 @media (max-width:640px){.fl-step{grid-template-columns:40px minmax(0,1fr);gap:12px}.fl-no{width:40px;height:40px;font-size:.85rem}.flow::before{left:19px}.fl-who{grid-template-columns:1fr}}
-/* order process picture (served from R2: img.velcura.top/home/order-process.webp) */
-.flow-pic{margin:26px 0 0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
-.flow-pic img{display:block;width:100%;height:auto}
+/* order process picture (served from R2: img.velcura.top/home/order-process.webp): full window width, edges fade into the page */
+.flow-pic{margin:64px 0 8px;width:100%;position:relative}
+.flow-pic img{display:block;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 90%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 7%,#000 90%,transparent 100%)}
+.flow-pic::before,.flow-pic::after{content:"";position:absolute;top:0;bottom:0;width:3%;z-index:1;pointer-events:none}
+.flow-pic::before{left:0;background:linear-gradient(90deg,var(--bg),rgba(251,248,243,0))}
+.flow-pic::after{right:0;background:linear-gradient(270deg,var(--bg),rgba(251,248,243,0))}
+.flow-pic .img-no{top:10%;left:auto;right:16px;z-index:2}
+@media (max-width:640px){.flow-pic{margin-top:36px}}
