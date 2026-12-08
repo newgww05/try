@@ -662,3 +662,4 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .pp-tech svg{width:15px;height:15px}
 @media (max-width:1020px){.pp-split{grid-template-columns:1fr}.pp-life{min-height:360px}.pp-places,.pp-opts{grid-template-columns:repeat(2,minmax(0,1fr))}.pp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.pp-cards.n4,.pp-also{grid-template-columns:1fr}.pp-card{grid-template-columns:1fr}.pp-card figure{order:-1}.pp-chart-in .core-g{column-gap:10px;font-size:.8rem}}
+.pp-word.home-word{margin:0}
