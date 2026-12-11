@@ -151,3 +151,54 @@ document.querySelectorAll('.core-more').forEach(function (d) {
     if (row && row.classList.contains('core-row')) row.classList.toggle('on', d.open);
   });
 });
+
+// Size finder: market tabs (US inches / Europe cm / Japan), bed drawn to scale, gentle autoplay until the visitor takes over
+document.querySelectorAll('.size-finder').forEach(function (sf) {
+  var tabs = [].slice.call(sf.querySelectorAll('.sf-tabs button')), body = sf.querySelector('tbody');
+  var rows = [].slice.call(body.rows), room = sf.querySelector('.sf-room'), bed = room.querySelector('.sf-bed');
+  var pad = room.querySelector('.sf-pad'), wings = room.querySelectorAll('.sf-wing'), now = sf.querySelector('.sf-now');
+  var still = window.matchMedia('(prefers-reduced-motion:reduce)').matches, market = 'us', cur = null, timer = null, auto = true; // with reduced motion the sizes still change, but without sliding (CSS)
+  var W = 240, H = 224, TOP = 10; // the room in centimetres
+  function box(el, x, y, w, h) { el.style.left = x / W * 100 + '%'; el.style.top = y / H * 100 + '%'; el.style.width = w / W * 100 + '%'; el.style.height = h / H * 100 + '%'; }
+  function show(r) {
+    if (cur) cur.classList.remove('now');
+    cur = r; r.classList.add('now');
+    var w = +r.dataset.w, h = +r.dataset.h, f = r.dataset.f, bw = f.indexOf('q') > -1 ? 152 : 91, bh = 203;
+    var y = TOP + (bh - h) * (h > 160 ? 0.5 : 0.62), x = (W - w) / 2;
+    box(bed, (W - bw) / 2, TOP, bw, bh); box(pad, x, y, w, h);
+    var wing = f.indexOf('w') > -1, wh = Math.min(86, h);
+    box(wings[0], wing ? x - 46 : x, y + (h - wh) / 2, 46, wh); box(wings[1], wing ? x + w : x + w - 46, y + (h - wh) / 2, 46, wh);
+    room.classList.toggle('wings', wing);
+    now.querySelector('b').textContent = r.querySelector('.sf-size b').textContent;
+    now.querySelector('span').textContent = r.querySelector('.sf-fits').textContent;
+  }
+  function inMarket(r) { return r.dataset.m.split(' ').indexOf(market) > -1; }
+  function setMarket(b) {
+    market = b.dataset.m;
+    tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === b)); });
+    sf.querySelectorAll('[data-in]').forEach(function (c) { c.textContent = b.dataset.unit === 'cm' ? c.dataset.cm : c.dataset.in; });
+    rows.sort(function (a, c) {
+      return (inMarket(c) - inMarket(a)) || (market === 'jp' ? a.dataset.jp - c.dataset.jp : 0) || (a.dataset.o - c.dataset.o);
+    });
+    rows.forEach(function (r, i) {
+      r.classList.toggle('mine', inMarket(r)); r.classList.remove('in'); r.style.setProperty('--i', Math.min(i, 12)); body.appendChild(r);
+    });
+    void body.offsetWidth;
+    rows.forEach(function (r) { r.classList.add('in'); });
+    show(rows[0]);
+  }
+  function stop() { auto = false; clearInterval(timer); }
+  function play() {
+    clearInterval(timer);
+    timer = setInterval(function () {
+      if (!auto) return;
+      var mine = rows.filter(inMarket); show(mine[(mine.indexOf(cur) + 1) % mine.length]);
+    }, still ? 3200 : 2200);
+  }
+  tabs.forEach(function (b) { b.addEventListener('click', function () { setMarket(b); auto = true; play(); }); });
+  rows.forEach(function (r) {
+    ['mouseenter', 'focus', 'click'].forEach(function (e) { r.addEventListener(e, function () { stop(); show(r); }); });
+  });
+  setMarket(tabs[0]);
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && auto) play(); else clearInterval(timer); }).observe(room);
+});
