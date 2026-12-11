@@ -181,7 +181,7 @@ document.querySelectorAll('.size-finder').forEach(function (sf) {
       return (inMarket(c) - inMarket(a)) || (market === 'jp' ? a.dataset.jp - c.dataset.jp : 0) || (a.dataset.o - c.dataset.o);
     });
     rows.forEach(function (r, i) {
-      r.classList.toggle('mine', inMarket(r)); r.classList.remove('in'); r.style.setProperty('--i', Math.min(i, 12)); body.appendChild(r);
+      r.hidden = !inMarket(r); r.classList.remove('in'); r.style.setProperty('--i', Math.min(i, 12)); body.appendChild(r);
     });
     void body.offsetWidth;
     rows.forEach(function (r) { r.classList.add('in'); });
@@ -195,10 +195,16 @@ document.querySelectorAll('.size-finder').forEach(function (sf) {
       var mine = rows.filter(inMarket); show(mine[(mine.indexOf(cur) + 1) % mine.length]);
     }, still ? 3200 : 2200);
   }
-  tabs.forEach(function (b) { b.addEventListener('click', function () { setMarket(b); auto = true; play(); }); });
+  tabs.forEach(function (b) { b.addEventListener('click', function () { setMarket(b); auto = true; play(); if (bar.classList.contains('stuck')) window.scrollTo({ top: mark.getBoundingClientRect().top + window.scrollY - navH() + 1, behavior: still ? 'auto' : 'smooth' }); }); });
   rows.forEach(function (r) {
     ['mouseenter', 'focus', 'click'].forEach(function (e) { r.addEventListener(e, function () { stop(); show(r); }); });
   });
+  // tabs stay under the navigation bar while the list scrolls; a marker before them tells when they are stuck
+  var bar = sf.querySelector('.sf-tabs'), mark = document.createElement('div'), head = document.querySelector('header.site');
+  sf.insertBefore(mark, bar);
+  function navH() { return head ? head.offsetHeight : 0; }
+  function stick() { sf.style.setProperty('--nav', navH() + 'px'); bar.classList.toggle('stuck', mark.getBoundingClientRect().top < navH()); }
+  window.addEventListener('scroll', stick, { passive: true }); window.addEventListener('resize', stick); stick();
   setMarket(tabs[0]);
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && auto) play(); else clearInterval(timer); }).observe(room);
 });
