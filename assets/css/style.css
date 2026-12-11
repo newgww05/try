@@ -704,3 +704,7 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .hh-stats a:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 .home-hero .lead{margin-bottom:30px}
 #quilting{scroll-margin-top:92px}
+/* page heading as a full-width band */
+.pp-word h1{font-family:Inter,"Noto Sans SC","Noto Sans JP",system-ui,sans-serif;font-weight:800;color:#fff;margin:0;line-height:1.1;letter-spacing:.05em;font-size:clamp(1.8rem,4vw,3rem)}
+.spec-first{padding-top:40px}
+.spec-note{margin:0 0 18px;color:var(--ink-2)}
