@@ -758,3 +758,7 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .sf-stage{top:calc(var(--nav) + var(--slim) + 46px)}
 .sf-table tr[hidden]{display:none!important}
 @media (max-width:640px){.size-finder{--tab:78px;--slim:54px;--nav:72px}.sf-tabs.stuck{margin-bottom:calc(28px + var(--tab) - var(--slim) - 22px)}.sf-tabs.stuck button{display:block;padding:5px 4px}.sf-tabs.stuck b{font-size:1.1rem}.sf-tabs.stuck span{font-size:.7rem}}
+/* structure page: layer list beside the two-sides picture, shown whole */
+.layers-pic{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:center}
+.layers-pic figure{margin:0}.layers-pic figure img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
+@media (max-width:1020px){.layers-pic{grid-template-columns:minmax(0,1fr)}}
