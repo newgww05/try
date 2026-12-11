@@ -692,3 +692,8 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 @media (max-width:900px){.home-hero{display:block;min-height:0}.home-hero .hh-bg{position:relative;inset:auto;aspect-ratio:1800/870}
   .home-hero .hh-bg::before{background:linear-gradient(180deg,rgba(251,248,243,0) 60%,var(--bg))}.home-hero .hh-in{padding-top:20px}
   .hh-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* no top bar: its content sits in the home band; a slightly taller navigation bar on desktop */
+.home-word .hw-contact{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px;margin-top:12px}
+.home-word .hw-contact a{color:#fff;font-size:.98rem;font-weight:500;letter-spacing:.02em;opacity:.95}
+.home-word .hw-contact a:hover{opacity:1;text-decoration:underline}
+@media (min-width:1021px){header.site .wrap{height:88px}.r-row[id],.pp-card{scroll-margin-top:106px}#protect{scroll-margin-top:92px}}
