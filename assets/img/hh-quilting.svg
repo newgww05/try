@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><rect width="400" height="200" fill="#eaf4f7"/>
+<defs>
+<pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H22M0 0V22" stroke="#5aa0b5" stroke-width="1.6"/></pattern>
+<pattern id="w" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10Q10 0 20 10T40 10" fill="none" stroke="#5aa0b5" stroke-width="1.6"/></pattern>
+<pattern id="s" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0H22M0 0V22" stroke="#5aa0b5" stroke-width="1.6"/></pattern>
+<pattern id="h" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="8" fill="none" stroke="#5aa0b5" stroke-width="1.6"/></pattern></defs>
+<g stroke="#bcd6df" stroke-width="2">
+<rect x="22" y="38" width="80" height="124" rx="10" fill="#fff"/><rect x="22" y="38" width="80" height="124" rx="10" fill="url(#d)"/>
+<rect x="114" y="38" width="80" height="124" rx="10" fill="#fff"/><rect x="114" y="38" width="80" height="124" rx="10" fill="url(#w)"/>
+<rect x="206" y="38" width="80" height="124" rx="10" fill="#fff"/><rect x="206" y="38" width="80" height="124" rx="10" fill="url(#s)"/>
+<rect x="298" y="38" width="80" height="124" rx="10" fill="#fff"/><rect x="298" y="38" width="80" height="124" rx="10" fill="url(#h)"/></g>
+</svg>

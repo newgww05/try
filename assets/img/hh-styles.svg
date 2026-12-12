@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200"><rect width="400" height="200" fill="#eaf4f7"/>
+<defs><pattern id="q" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H16M0 0V16" stroke="#fff" stroke-opacity=".55" stroke-width="1.4"/></pattern></defs>
+<ellipse cx="200" cy="178" rx="150" ry="10" fill="#0b3a5c" opacity=".12"/>
+<g transform="translate(70 120)"><rect width="260" height="44" rx="8" fill="#042c5a"/><rect width="260" height="44" rx="8" fill="url(#q)"/></g>
+<g transform="translate(80 92)"><rect width="240" height="40" rx="8" fill="#91979f"/><rect width="240" height="40" rx="8" fill="url(#q)"/></g>
+<g transform="translate(90 66)"><rect width="220" height="38" rx="8" fill="#abcfdc"/><rect width="220" height="38" rx="8" fill="url(#q)"/></g>
+<g transform="translate(100 42)"><rect width="200" height="36" rx="8" fill="#b8d7c7"/><rect width="200" height="36" rx="8" fill="url(#q)"/></g>
+<g transform="translate(110 20)"><rect width="180" height="34" rx="8" fill="#ffffff" stroke="#cfdde3"/><rect width="180" height="34" rx="8" fill="url(#q)" opacity=".0"/><path d="M122 4l24 0 0 26-24 0z" fill="#1f7a8c" opacity=".85"/></g>
+</svg>

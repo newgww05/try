@@ -808,3 +808,22 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
   .ap.on .ap-art{grid-column:2;height:150px}.ap.on .ap-txt{grid-column:2}}
 .ap-art{width:100%;object-fit:cover;object-position:center;flex:none}
 @media (max-width:900px){.ap.on .ap-art{width:100%}}
+
+/* home hero stat cards: flip */
+.hh-stats{gap:12px;max-width:600px}
+.hh-stats a.hs{position:relative;display:block;height:150px;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;perspective:900px;transition:none}
+.hh-stats a.hs:hover{transform:none;background:none;box-shadow:none}
+.hs-card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.hs:hover .hs-card,.hs:focus-visible .hs-card{transform:rotateY(180deg)}
+.hs-face{position:absolute;inset:0;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 6px 18px rgba(20,40,60,.1)}
+.hs-front{justify-content:flex-end;padding:14px 14px 12px;background:rgba(255,255,255,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.9)}
+.hs-front b{font-size:clamp(1.9rem,3vw,2.6rem)!important}
+.hs-back{transform:rotateY(180deg);background:linear-gradient(160deg,#1f7a8c,#0f4f66);color:#fff}
+.hs-art{display:block;width:100%;height:45%;object-fit:cover;flex:none}
+.hs-txt{display:block;padding:8px 10px 10px;font-size:.78rem;line-height:1.35;color:#fff!important;margin:0!important}
+.hs-txt b{display:inline!important;font-family:var(--serif);font-size:1.05rem!important;color:#fff!important;margin-right:2px}
+.hs-txt i{font-style:normal;display:block;margin-top:4px}
+.hh-stats a.hs:hover span{text-decoration:none}
+.hh-stats a.hs:hover .hs-front span{color:var(--ink-2)}
+@media (max-width:900px){.hh-stats a.hs{height:140px}}
+.hs-txt{font-weight:500}.hs-front{justify-content:flex-start}
