@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: a baby sleeping on a washable pad in a crib">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7EDE6"/><stop offset="1" stop-color="#F3E7DC"/></linearGradient>
+ <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8DCCF"/><stop offset="1" stop-color="#8CC4B1"/></linearGradient>
+ <pattern id="quilt" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 14 Q14 3 28 14 T56 14" fill="none" stroke="#FFFFFF" stroke-opacity=".65" stroke-width="2" stroke-dasharray="4 4"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#wall)"/>
+<rect y="620" width="1200" height="180" fill="#E2CDB4"/>
+<!-- stars on the wall -->
+<g fill="#F4C99E"><path d="M200 140 l12 26 28 3 -21 19 6 28 -25 -14 -25 14 6 -28 -21 -19 28 -3z"/><path d="M1000 200 l9 19 21 2 -16 14 5 21 -19 -11 -19 11 5 -21 -16 -14 21 -2z"/></g>
+<circle cx="900" cy="110" r="10" fill="#F4C99E"/><circle cx="330" cy="250" r="8" fill="#F4C99E"/>
+<!-- mobile -->
+<path d="M600 0 V120 M480 120 H720" stroke="#B48C62" stroke-width="5"/>
+<g><path d="M500 120 V170 M600 120 V190 M700 120 V165" stroke="#B48C62" stroke-width="3"/><circle cx="500" cy="190" r="22" fill="#9CC7E6"/><path d="M582 210 l18 -30 18 30z" fill="#E9A36B"/><circle cx="700" cy="185" r="20" fill="#B8DCCF"/></g>
+<!-- crib -->
+<rect x="250" y="330" width="700" height="290" rx="16" fill="none" stroke="#C9A37A" stroke-width="16"/>
+<rect x="266" y="480" width="668" height="70" rx="12" fill="#FFFFFF"/>
+<path d="M330 470 h540 l18 40 h-576z" fill="url(#pad)"/><path d="M330 470 h540 l18 40 h-576z" fill="url(#quilt)"/>
+<!-- baby -->
+<circle cx="470" cy="440" r="48" fill="#F6CDB0"/><path d="M430 420 q40 -40 80 0" stroke="#C99A72" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M455 446 q6 5 12 0 M482 446 q6 5 12 0" stroke="#7A5A48" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="452" cy="462" r="7" fill="#F2A9A0" opacity=".6"/><circle cx="496" cy="462" r="7" fill="#F2A9A0" opacity=".6"/>
+<path d="M510 430 q150 -30 280 6 q20 20 0 36 h-280 q-24 -20 0 -42z" fill="#F4C99E"/>
+<path d="M560 440 h200" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3" stroke-dasharray="8 8"/>
+<!-- crib bars -->
+<g stroke="#C9A37A" stroke-width="10"><path d="M330 330 V470 M410 330 V470 M780 330 V470 M860 330 V470"/></g>
+<rect x="250" y="600" width="700" height="20" rx="8" fill="#B48C62"/>
+<path d="M270 620 v60 M930 620 v60" stroke="#B48C62" stroke-width="16" stroke-linecap="round"/>
+</svg>

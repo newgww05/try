@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: an older person sleeping on a washable underpad at home">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF3F7"/><stop offset="1" stop-color="#F6EFE4"/></linearGradient>
+ <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC7E6"/><stop offset="1" stop-color="#6FA8D3"/></linearGradient>
+ <pattern id="quilt" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 Q15 3 30 15 T60 15" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 4"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#wall)"/>
+<rect y="610" width="1200" height="190" fill="#D9C3A5"/>
+<path d="M0 660 H1200 M0 720 H1200" stroke="#C9AF8C" stroke-width="3"/>
+<!-- window with moon -->
+<rect x="820" y="90" width="260" height="280" rx="10" fill="#C9DCEB"/><circle cx="1000" cy="170" r="38" fill="#FBF3DF"/><circle cx="1016" cy="160" r="34" fill="#C9DCEB"/>
+<path d="M950 90 v280 M820 230 h260" stroke="#EEF3F7" stroke-width="10"/>
+<!-- night table and lamp -->
+<rect x="70" y="470" width="150" height="150" rx="10" fill="#C9A37A"/><rect x="82" y="500" width="126" height="10" rx="5" fill="#B48C62"/>
+<path d="M110 470 h70 l-12 -70 h-46z" fill="#F2C994"/><rect x="141" y="400" width="8" height="70" fill="#8C6A4A"/>
+<ellipse cx="145" cy="400" rx="80" ry="34" fill="#FBE3B5" opacity=".45"/>
+<!-- bed -->
+<rect x="250" y="310" width="40" height="320" rx="14" fill="#B48C62"/>
+<rect x="270" y="470" width="790" height="110" rx="20" fill="#FFFFFF"/>
+<rect x="270" y="560" width="790" height="50" rx="12" fill="#C9A37A"/>
+<ellipse cx="380" cy="455" rx="95" ry="40" fill="#EAF1F6"/>
+<!-- pad under the hips -->
+<path d="M520 470 h330 l24 60 h-378z" fill="url(#pad)"/><path d="M520 470 h330 l24 60 h-378z" fill="url(#quilt)"/>
+<!-- person: head on pillow, blanket -->
+<circle cx="385" cy="430" r="44" fill="#F1C7A6"/><path d="M345 418 q40 -48 82 -4 q-6 -34 -42 -38 q-34 2 -40 42z" fill="#D6DCE2"/>
+<path d="M372 432 q6 5 12 0 M395 432 q6 5 12 0" stroke="#7A5A48" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M430 440 q120 -46 300 -20 q150 22 230 40 q10 30 -10 44 l-520 0 q-40 -20 0 -64z" fill="#7FB8A8"/>
+<path d="M480 450 q200 -20 470 14" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="3" fill="none"/>
+<text x="1040" y="430" font-family="Arial" font-size="40" fill="#9FB3C4" font-weight="bold">z</text><text x="1070" y="390" font-family="Arial" font-size="30" fill="#B8C8D5" font-weight="bold">z</text>
+</svg>

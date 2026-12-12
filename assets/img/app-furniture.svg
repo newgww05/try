@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: washable pads protecting a sofa seat and a wheelchair">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF2EE"/><stop offset="1" stop-color="#F5EEE3"/></linearGradient>
+ <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9CC7E6"/><stop offset="1" stop-color="#6FA8D3"/></linearGradient>
+ <pattern id="quilt" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 14 Q14 3 28 14 T56 14" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 4"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#wall)"/>
+<rect y="620" width="1200" height="180" fill="#D9C3A5"/>
+<!-- picture and plant -->
+<rect x="250" y="110" width="220" height="150" rx="8" fill="#FFFFFF" stroke="#C9A37A" stroke-width="10"/><path d="M270 240 l60 -70 50 50 30 -30 50 50z" fill="#9CC8B5"/><circle cx="420" cy="160" r="18" fill="#F4C99E"/>
+<g transform="translate(90 500)"><rect x="-34" y="60" width="68" height="62" rx="10" fill="#E9A36B"/><path d="M0 60 C-60 0 -40 -60 0 -80 C40 -60 60 0 0 60z" fill="#6FAE7A"/><path d="M0 60 C-80 30 -100 -10 -64 -40 M0 60 C80 30 100 -10 64 -40" stroke="#5E9E6B" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<!-- sofa -->
+<rect x="180" y="330" width="560" height="170" rx="40" fill="#C88A6B"/>
+<rect x="150" y="410" width="90" height="200" rx="34" fill="#B57858"/><rect x="680" y="410" width="90" height="200" rx="34" fill="#B57858"/>
+<rect x="210" y="470" width="500" height="120" rx="24" fill="#D69C7D"/>
+<path d="M260 462 h400 l18 58 h-436z" fill="url(#pad)"/><path d="M260 462 h400 l18 58 h-436z" fill="url(#quilt)"/>
+<path d="M200 600 v30 M720 600 v30" stroke="#8C6A4A" stroke-width="14" stroke-linecap="round"/>
+<!-- cat on the pad -->
+<ellipse cx="470" cy="455" rx="70" ry="30" fill="#5D6B76"/><circle cx="535" cy="440" r="24" fill="#5D6B76"/><path d="M522 420 l6 -18 10 14 M542 420 l8 -16 6 16" fill="#5D6B76" stroke="#5D6B76" stroke-width="6" stroke-linejoin="round"/><path d="M400 460 q-40 10 -30 -24" stroke="#5D6B76" stroke-width="12" fill="none" stroke-linecap="round"/>
+<!-- wheelchair -->
+<g transform="translate(830 330)">
+ <circle cx="120" cy="230" r="80" fill="none" stroke="#3F5262" stroke-width="14"/><circle cx="120" cy="230" r="10" fill="#3F5262"/>
+ <path d="M120 150 V230 M40 230 H200 M63 173 L177 287 M177 173 L63 287" stroke="#8A9AA6" stroke-width="4"/>
+ <circle cx="250" cy="290" r="20" fill="none" stroke="#3F5262" stroke-width="10"/>
+ <path d="M40 40 V170 H230 L250 290 M40 40 h-30" stroke="#3F5262" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M45 150 h185 l12 30 h-197z" fill="url(#pad)"/><path d="M45 150 h185 l12 30 h-197z" fill="url(#quilt)"/>
+ <path d="M42 50 v100" stroke="#6FA8D3" stroke-width="22" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Illustration: a care bed in a nursing home with a handled washable underpad">
+<defs>
+ <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8F1F4"/><stop offset="1" stop-color="#F2F5F4"/></linearGradient>
+ <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8DCCF"/><stop offset="1" stop-color="#8CC4B1"/></linearGradient>
+ <pattern id="quilt" width="60" height="30" patternUnits="userSpaceOnUse"><path d="M0 15 Q15 3 30 15 T60 15" fill="none" stroke="#FFFFFF" stroke-opacity=".65" stroke-width="2" stroke-dasharray="4 4"/></pattern>
+</defs>
+<rect width="1200" height="800" fill="url(#wall)"/>
+<rect y="620" width="1200" height="180" fill="#CFD9DE"/>
+<path d="M0 670 H1200 M0 730 H1200" stroke="#BCC8CE" stroke-width="3"/>
+<!-- wall sign with cross and window -->
+<rect x="110" y="110" width="120" height="120" rx="20" fill="#FFFFFF"/><path d="M170 140 v60 M140 170 h60" stroke="#2496A0" stroke-width="18" stroke-linecap="round"/>
+<rect x="840" y="90" width="250" height="250" rx="10" fill="#CFE4F3"/><path d="M965 90 v250 M840 215 h250" stroke="#E8F1F4" stroke-width="10"/>
+<!-- IV stand -->
+<path d="M1040 380 V610 M1000 610 h80" stroke="#8A9AA6" stroke-width="8" stroke-linecap="round"/><rect x="1015" y="380" width="50" height="70" rx="12" fill="#DCEBF5" stroke="#8A9AA6" stroke-width="4"/>
+<!-- care bed -->
+<rect x="210" y="330" width="34" height="300" rx="10" fill="#8A9AA6"/><rect x="930" y="400" width="34" height="230" rx="10" fill="#8A9AA6"/>
+<rect x="230" y="470" width="720" height="90" rx="14" fill="#FFFFFF"/>
+<rect x="240" y="560" width="700" height="24" rx="8" fill="#5D7486"/>
+<circle cx="300" cy="630" r="22" fill="#3F5262"/><circle cx="880" cy="630" r="22" fill="#3F5262"/><path d="M300 584 v24 M880 584 v24" stroke="#5D7486" stroke-width="10"/>
+<ellipse cx="340" cy="458" rx="80" ry="34" fill="#EAF1F6"/>
+<!-- handled pad -->
+<path d="M450 470 h380 l22 52 h-424z" fill="url(#pad)"/><path d="M450 470 h380 l22 52 h-424z" fill="url(#quilt)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"><path d="M470 470 q0 -40 40 -40 h20 q40 0 40 40"/><path d="M740 470 q0 -40 40 -40 h20 q40 0 40 40"/></g>
+<!-- side rail -->
+<path d="M420 430 h420" stroke="#8A9AA6" stroke-width="10" stroke-linecap="round" opacity=".55"/><path d="M450 430 v40 M630 430 v40 M810 430 v40" stroke="#8A9AA6" stroke-width="6" opacity=".55"/>
+<!-- folded spare pads -->
+<g transform="translate(60 520)"><rect width="110" height="26" rx="8" fill="#8CC4B1"/><rect y="-26" width="110" height="26" rx="8" fill="#9CC7E6"/><rect y="-52" width="110" height="26" rx="8" fill="#B8DCCF"/></g>
+</svg>

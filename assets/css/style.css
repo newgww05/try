@@ -788,3 +788,23 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
   .ap:first-child{border-top:0}.ap-no{font-size:1.3rem;min-width:2.2em}.ap-ic{width:30px;height:30px;margin-bottom:6px}.ap-foot b{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){.ap,.ap-more{transition:none}}
 .ap:hover,.ap:focus,.ap:visited{color:#fff}
+/* applications panels: flip on hover, illustration on the back */
+.ap{padding:0;perspective:1400px;background:none!important}
+.ap.on{flex-grow:2.6}
+.ap-card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.3,.85,.3,1)}
+.ap.on .ap-card{transform:rotateY(180deg)}
+.ap-face{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:34px 22px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.ap-back{transform:rotateY(180deg);background:linear-gradient(180deg,rgba(36,150,160,.96),rgba(29,110,140,.96));justify-content:flex-start;gap:16px;padding:28px 24px 30px}
+.ap-art{display:block;height:45%;min-height:0;border-radius:14px;background:#fff center/cover no-repeat;box-shadow:0 10px 26px rgba(0,30,50,.28)}
+.ap-txt{display:flex;flex-direction:column;gap:8px;margin-top:auto}
+.ap-txt b{font-size:1.15rem;font-weight:700;line-height:1.3}
+.ap-txt>span{font-size:.92rem;line-height:1.55;opacity:.95}
+.ap-txt i{display:inline-flex;font-style:normal}.ap-txt i svg{width:22px;height:22px}
+.ap-back .ap-no{font-size:1.4rem;opacity:.8}
+.ap-more{display:none}
+@media (max-width:900px){.ap{perspective:none}.ap-card{position:relative;transform:none!important;transition:none}
+  .ap-face{position:relative;padding:16px 18px;flex-direction:row;align-items:flex-start;gap:14px;justify-content:flex-start}
+  .ap-back{display:none;transform:none}.ap.on .ap-front{display:none}.ap.on .ap-back{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:8px 14px}
+  .ap.on .ap-art{grid-column:2;height:150px}.ap.on .ap-txt{grid-column:2}}
+.ap-art{width:100%;object-fit:cover;object-position:center;flex:none}
+@media (max-width:900px){.ap.on .ap-art{width:100%}}
