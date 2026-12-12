@@ -762,3 +762,8 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .layers-pic{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:center}
 .layers-pic figure{margin:0}.layers-pic figure img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow)}
 @media (max-width:1020px){.layers-pic{grid-template-columns:minmax(0,1fr)}}
+/* footer: four link columns pushed right, with clear space after the company block */
+@media (min-width:1021px){
+  footer.site .cols{grid-template-columns:minmax(0,1.35fr) minmax(24px,.55fr) repeat(4,minmax(0,1fr));column-gap:28px}
+  footer.site .cols>div:nth-child(2){grid-column-start:3}
+}
