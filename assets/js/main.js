@@ -208,3 +208,11 @@ document.querySelectorAll('.size-finder').forEach(function (sf) {
   setMarket(tabs[0]);
   if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { if (es[0].isIntersecting && auto) play(); else clearInterval(timer); }).observe(room);
 });
+
+// Applications: the panel under the pointer (or keyboard focus) becomes the active one
+document.querySelectorAll('.ap-row').forEach(function (row) {
+  var ps = [].slice.call(row.querySelectorAll('.ap'));
+  ps.forEach(function (a) {
+    ['mouseenter', 'focus'].forEach(function (e) { a.addEventListener(e, function () { ps.forEach(function (x) { x.classList.toggle('on', x === a); }); }); });
+  });
+});
