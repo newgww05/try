@@ -869,3 +869,7 @@ body.plum .spec-t th{color:var(--plum)}
 body.plum .r-row{border-top-color:rgba(94,26,49,.12)}
 body.plum .cta-band .btn{color:var(--plum)}
 body.plum footer.site{background:#24191C;color:#C09A9A}
+/* band subline: "step by step" stands out by form, never larger than the heading */
+.pp-word .sbs{margin-top:12px;font-size:1rem;letter-spacing:.05em}
+.pp-word .sbs em{display:inline-block;margin-left:.35em;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.3rem,2.2vw,1.75rem);letter-spacing:.02em;line-height:1.1;padding:0 .15em .12em;border-bottom:2px dashed rgba(255,255,255,.75);vertical-align:-.08em}
+.pp-word .sbs em{margin:0 .2em}
