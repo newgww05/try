@@ -842,3 +842,4 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 @media (max-width:900px){.home-panels .ap-row{height:auto}.home-panels .ap-bg img{object-position:70% center}.ap-big{font-size:2rem;margin:0 0 2px}}
 .ap-bn{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1;font-weight:400}
 .ap-txt>span.ap-bn{font-size:2.6rem;line-height:1;opacity:1;margin-bottom:-4px}
+.ap-top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.ap-tag{font-size:1rem;font-weight:600;letter-spacing:.04em;opacity:.95}
