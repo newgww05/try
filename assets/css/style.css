@@ -873,3 +873,9 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .pp-word .sbs{margin-top:12px;font-size:1rem;letter-spacing:.05em}
 .pp-word .sbs em{display:inline-block;margin-left:.35em;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.3rem,2.2vw,1.75rem);letter-spacing:.02em;line-height:1.1;padding:0 .15em .12em;border-bottom:2px dashed rgba(255,255,255,.75);vertical-align:-.08em}
 .pp-word .sbs em{margin:0 .2em}
+/* home panels: span the full screen width; no 01-04 sequence numbers */
+.home-panels .ap-row{max-width:none}
+.home-panels .ap-no{display:none}
+.home-panels .ap-front{justify-content:flex-end}
+.home-panels .ap-top{min-height:0}
+.home-panels .ap-art{object-fit:contain;background:#eaf4f7}
