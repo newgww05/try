@@ -873,3 +873,17 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .pp-word .sbs{margin-top:12px;font-size:1rem;letter-spacing:.05em}
 .pp-word .sbs em{display:inline-block;margin-left:.35em;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.3rem,2.2vw,1.75rem);letter-spacing:.02em;line-height:1.1;padding:0 .15em .12em;border-bottom:2px dashed rgba(255,255,255,.75);vertical-align:-.08em}
 .pp-word .sbs em{margin:0 .2em}
+
+/* series pages: group band + one row of all series, kept on screen while scrolling */
+.sx-band{margin-bottom:0}
+.sx-tabs{position:sticky;top:var(--hdr-h,88px);z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(20,40,60,.06)}
+.sx-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:10px;padding-bottom:10px}
+.sx-in::-webkit-scrollbar{display:none}
+.sx-tabs a{flex:1 0 auto;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 12px;border-radius:12px;text-decoration:none;color:var(--ink-2);transition:background .2s,color .2s}
+.sx-tabs a b{font-family:var(--serif);font-weight:500;font-size:1.15rem;line-height:1.1;color:var(--brand-deep)}
+.sx-tabs a span{font-size:.78rem;white-space:nowrap}
+.sx-tabs a:hover{background:var(--brand-soft)}
+.sx-tabs a.on{background:var(--brand);color:#fff}
+.sx-tabs a.on b{color:#fff}
+@media (max-width:900px){.sx-tabs{top:var(--hdr-h,64px)}.sx-tabs a{flex:0 0 auto;padding:6px 10px}}
+.sx-in{position:relative}

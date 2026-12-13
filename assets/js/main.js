@@ -227,3 +227,9 @@ document.querySelectorAll('.ap-row').forEach(function (row) {
   box.addEventListener('mouseenter',function(){held=true;cards.forEach(function(c){c.classList.remove('flip')});});
   box.addEventListener('mouseleave',function(){held=false;});
 })();
+
+/* series row: bring the current series into view on narrow screens */
+document.querySelectorAll('.sx-in').forEach(function (row) {
+  var on = row.querySelector('a.on'); if (!on) return;
+  row.scrollLeft = on.offsetLeft - (row.clientWidth - on.offsetWidth) / 2;
+});
