@@ -828,3 +828,17 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 @media (max-width:900px){.hh-stats a.hs{height:140px}}
 .hs-txt{font-weight:500}.hs-front{justify-content:flex-start}
 .hs.flip .hs-card{transform:rotateY(180deg)}
+
+/* home: hero picture split into flip panels (same pattern as Applications) */
+.home-panels .ap-row{height:clamp(480px,46vw,680px)}
+.home-panels .ap-bg img{object-position:right center}
+.home-panels .ap-bg::after{background:linear-gradient(180deg,rgba(14,46,70,.42) 0%,rgba(14,46,70,.08) 26%,rgba(14,46,70,.1) 55%,rgba(14,46,70,.72) 100%)}
+.ap-big{display:block;font-family:var(--serif);font-size:clamp(3rem,5.4vw,4.8rem);line-height:1;font-weight:400;margin:0 0 6px;text-shadow:0 2px 14px rgba(0,25,45,.35)}
+.home-panels .ap-foot b{font-size:1.2rem;text-shadow:0 1px 8px rgba(0,25,45,.4)}
+.home-panels .ap-no{text-shadow:0 1px 8px rgba(0,25,45,.35)}
+.hh-cap{padding-top:34px;padding-bottom:8px;text-align:center}
+.hh-cap h1{margin:0 0 10px;font-size:clamp(1.7rem,3vw,2.5rem)}
+.hh-cap .lead{max-width:720px;margin:0 auto}
+@media (max-width:900px){.home-panels .ap-row{height:auto}.home-panels .ap-bg img{object-position:70% center}.ap-big{font-size:2rem;margin:0 0 2px}}
+.ap-bn{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1;font-weight:400}
+.ap-txt>span.ap-bn{font-size:2.6rem;line-height:1;opacity:1;margin-bottom:-4px}
