@@ -843,3 +843,12 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .ap-bn{display:block;font-family:var(--serif);font-size:2.6rem;line-height:1;font-weight:400}
 .ap-txt>span.ap-bn{font-size:2.6rem;line-height:1;opacity:1;margin-bottom:-4px}
 .ap-top{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}.ap-tag{font-size:1rem;font-weight:600;letter-spacing:.04em;opacity:.95}
+/* experiment: pure-white page, so white-backed pictures merge with the page */
+body.pure-white{--bg:#fff;--bg-alt:#fff;background:#fff}
+body.pure-white header.site,body.pure-white .page-hero,body.pure-white .block,body.pure-white .block.alt,body.pure-white .block.white,body.pure-white footer.site{background:#fff}
+body.pure-white img{box-shadow:none}
+body.pure-white .brand-band{background:#fff;border-bottom-color:transparent}
+body.pure-white .page-hero .media,body.pure-white .split-media,body.pure-white .split-media img{box-shadow:none;border-radius:0;background:#fff}
+body.pure-white .page-hero .media img,body.pure-white .split-media img{mix-blend-mode:multiply}
+body.pure-white .page-hero .media img,body.pure-white .split-media img{object-fit:contain;-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 72%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 72%,transparent 100%)}
+body.pure-white .page-hero .media img,body.pure-white .split-media img{filter:brightness(1.012);-webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 78%,transparent 100%);mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,#000 78%,transparent 100%)}
