@@ -216,3 +216,14 @@ document.querySelectorAll('.ap-row').forEach(function (row) {
     ['mouseenter', 'focus'].forEach(function (e) { a.addEventListener(e, function () { ps.forEach(function (x) { x.classList.toggle('on', x === a); }); }); });
   });
 });
+
+/* home hero stat cards: flip one card at a time until the visitor hovers */
+(function(){
+  var box=document.querySelector('.hh-stats'); if(!box) return;
+  var cards=[].slice.call(box.querySelectorAll('.hs')); if(!cards.length) return;
+  var i=-1, held=false;
+  function step(){ if(held) return; cards.forEach(function(c){c.classList.remove('flip')}); i=(i+1)%(cards.length+1); if(i<cards.length) cards[i].classList.add('flip'); }
+  setTimeout(function(){ step(); setInterval(step,2600); },1200);
+  box.addEventListener('mouseenter',function(){held=true;cards.forEach(function(c){c.classList.remove('flip')});});
+  box.addEventListener('mouseleave',function(){held=false;});
+})();

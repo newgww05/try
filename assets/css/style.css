@@ -827,3 +827,4 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .hh-stats a.hs:hover .hs-front span{color:var(--ink-2)}
 @media (max-width:900px){.hh-stats a.hs{height:140px}}
 .hs-txt{font-weight:500}.hs-front{justify-content:flex-start}
+.hs.flip .hs-card{transform:rotateY(180deg)}
