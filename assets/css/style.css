@@ -928,3 +928,11 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 @media (min-width:1021px){.sx-tabs .sx-in{align-items:stretch}.sx-tabs .sx-in a{flex-shrink:1;min-width:0}.sx-tabs .sx-in a span{display:block;white-space:normal;max-width:17em;line-height:1.3;text-align:center;text-wrap:balance}}
 
 #colours,#prints,#handles{scroll-margin-top:92px}
+
+/* choices inside a spec row (home, OEM table) */
+.sp-opts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sp-opts li{margin:0;padding:0}
+.sp-opts b{display:block;font-weight:600;color:var(--ink)}
+.sp-opts span{display:block;font-size:.88rem}
+.sp-note{margin:8px 0 0;font-size:.82rem;line-height:1.55;color:var(--ink-3)}
+.spec-t tr:last-child>th,.spec-t tr:last-child>td{border-bottom:1px solid rgba(0,0,0,.08)}
