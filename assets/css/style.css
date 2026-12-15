@@ -903,3 +903,7 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .pm-text .spec-t tr:last-child>*{border-bottom:0}
 @media (max-width:1020px){.pm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.pm-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* three plain pads, then two wide ones with wings */
+@media (min-width:1021px){.pm-32{grid-template-columns:repeat(6,minmax(0,1fr))}.pm-32>*{grid-column:span 2}.pm-32>*:nth-child(n+4){grid-column:span 3}.pm-32>*:nth-child(n+4) .pm-main img{aspect-ratio:2/1}}
+.pm-32 .pm-thumbs figure:first-child img{object-fit:contain;border-radius:0}
