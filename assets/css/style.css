@@ -887,3 +887,19 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .sx-tabs a.on b{color:#fff}
 @media (max-width:900px){.sx-tabs{top:var(--hdr-h,64px)}.sx-tabs a{flex:0 0 auto;padding:6px 10px}}
 .sx-in{position:relative}
+
+/* pets/index: more pet pad builds (pet_more.py) */
+.pm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.pm-card{background:#fff;border:1px solid var(--line,#e3e8ee);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.pm-card figure{margin:0;min-width:0}
+.pm-card img{display:block;width:100%;background:#fff}
+.pm-main img{aspect-ratio:4/3;object-fit:contain;padding:14px}
+.pm-thumbs{display:grid;gap:6px;padding:0 12px}
+.pm-thumbs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.pm-thumbs.n4{grid-template-columns:repeat(4,minmax(0,1fr))}.pm-thumbs.n5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.pm-thumbs img{height:100px;object-fit:cover;border-radius:8px}
+.pm-text{padding:16px 18px 18px}
+.pm-text h3{margin:0 0 8px;font-size:1.2rem}
+.pm-text .spec-t{font-size:.88rem;margin:0}
+.pm-text .spec-t tr:last-child>*{border-bottom:0}
+@media (max-width:1020px){.pm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.pm-grid{grid-template-columns:minmax(0,1fr)}}
