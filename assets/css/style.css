@@ -565,6 +565,8 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .pr-grid.c4 .pr-cell img{aspect-ratio:4/3;object-fit:cover}
 .pr-grid.c4 .pr-cell figcaption{font-size:.92rem;padding:10px 10px 12px}
 .pr-grid.c4 .pr-cell figcaption b{font-size:.8rem;margin-bottom:2px}
+@media (min-width:641px){.pr-grid.c4.c3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.pr-grid.c4.c3 .pr-cell:last-child:nth-child(odd){grid-column:1/-1}}
 @media (max-width:900px){.pr-grid.c4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* order process: numbered timeline, each step says what the buyer does and what we do */
 .flow{list-style:none;margin:0;padding:0;position:relative}
@@ -912,7 +914,7 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .pm-text .tag{margin-bottom:6px;font-variant-numeric:tabular-nums}
 .pm-card{scroll-margin-top:170px}
 .pm-card figcaption{font-size:.74rem;font-weight:600;color:var(--brand-deep);text-align:center;padding:4px 0 0;font-variant-numeric:tabular-nums}
-.it-series{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.it-series{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .it-s{display:block;padding:16px 18px;border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none;background:#fff}
 .it-s:hover{border-color:var(--brand)}
 .it-s b{display:block;font-size:1.5rem;line-height:1.2;color:var(--brand-deep)}
