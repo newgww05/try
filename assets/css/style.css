@@ -495,6 +495,16 @@ footer.site li.certs-li .cert-badges span{font-size:.72rem;padding:4px 8px}
 .r-thumbs.n1{grid-template-columns:1fr}.r-thumbs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .r-thumbs.n3{grid-template-columns:repeat(3,minmax(0,1fr))}.r-thumbs.n4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .r-thumbs img{aspect-ratio:1/1}
+/* colour wheel: main picture on top, under it two small pictures one above the other and the wheel beside them; the column is as tall as the text */
+.r-media:has(.r-wheel){grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
+.r-media:has(.r-wheel) .r-main{grid-column:1/-1}
+.r-media:has(.r-wheel) .r-thumbs{grid-template-columns:minmax(0,1fr)}
+.r-media:has(.r-wheel) .r-thumbs figure{display:flex;flex-direction:column;justify-content:center}
+.r-wheel{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.r-wheel .img-n,.r-wheel img{width:100%}
+.r-wheel img{aspect-ratio:1/1;height:auto}
+@media (min-width:901px){.r-media:has(.r-wheel){align-self:stretch;grid-template-rows:minmax(0,1fr) auto}.r-media:has(.r-wheel) .r-main .img-n{height:100%;display:grid;align-items:center}}
+@media (max-width:640px){.r-media:has(.r-wheel){grid-template-columns:minmax(0,1fr)}.r-media:has(.r-wheel) .r-thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .r-text{min-width:0}
 .r-text h3{font-size:1.5rem;margin:8px 0 10px}
 .r-text .tag{margin-bottom:2px}
