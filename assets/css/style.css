@@ -949,3 +949,27 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .sp-note{margin:8px 0 0;font-size:.82rem;line-height:1.55;color:var(--ink-3)}
 .spec-t tr:last-child>th,.spec-t tr:last-child>td{border-bottom:1px solid rgba(0,0,0,.08)}
 .lay-list .lay-x::before{content:"+";background:#fff;color:var(--primary,#2F6E9E);border:1.5px solid currentColor}
+
+/* ---------- Wide navigation bar (desktop): logo and menu far left, contact and language far right ---------- */
+@media (min-width:1021px){
+  header.site .wrap{height:108px;max-width:none;padding:0 clamp(24px,3.4vw,72px);gap:clamp(14px,1.5vw,30px)}
+  header.site .logo{flex:none;font-size:1.7rem}
+  header.site nav.main{margin-left:clamp(10px,4vw,96px);margin-right:auto}
+  header.site nav.main ul{gap:clamp(4px,1.7vw,34px)}
+  header.site nav.main>ul>li>a{font-size:clamp(.92rem,.6rem + .45vw,1.06rem)}
+  header.site .btn-primary.hd{flex:none;padding:13px 28px}
+  .r-row[id],.pp-card{scroll-margin-top:126px}
+  #protect,#quilting,#colours,#prints,#handles{scroll-margin-top:112px}
+  .pm-card{scroll-margin-top:190px}
+  .sf-stage{top:128px}
+  .size-finder{--nav:108px}
+  .size-finder .sf-stage{top:calc(var(--nav) + var(--slim) + 46px)}
+  .sx-tabs{top:var(--hdr-h,108px)}
+}
+@media (min-width:1021px) and (max-width:1240px){
+  header.site nav.main{margin-left:0}
+  header.site nav.main ul{gap:4px}
+  header.site nav.main>ul>li>a{padding:10px 8px}
+  header.site .btn-primary.hd{padding:12px 20px}
+}
+@media (min-width:1181px){html[lang=de] header.site .btn-primary.hd,html[lang=fr] header.site .btn-primary.hd{display:inline-flex}}
