@@ -1002,3 +1002,5 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 }
 @media (max-width:900px){.home-panels .ap.on .ap-front{display:flex}.home-panels .ap.on .ap-back{display:none}}
 @media (min-width:1301px) and (max-width:1560px){.home-panels .ap-foot b,.home-panels .ap-txt b{font-size:1rem}}
+/* line under the home headline: always one line on a computer; its line box keeps the height of two lines, so the space between the blue bands stays the same */
+@media (min-width:901px){.hh-cap{max-width:none}.hh-cap .lead{max-width:none;white-space:nowrap;font-size:min(1.15rem,1.35vw);line-height:60.7px}html[lang=zh] .hh-cap .lead,html[lang=ja] .hh-cap .lead{line-height:66.2px}}
