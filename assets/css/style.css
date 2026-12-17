@@ -978,8 +978,8 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .home-panels .ap-bg .img-n{height:100%}
 .home-panels .ap-bg img{object-position:center bottom}
 @media (min-width:901px){
-  .home-panels .ap-row{max-width:none;height:clamp(480px,40vw,960px)}
-  .home-panels .ap.on{flex-grow:1.72}
+  .home-panels .ap-row{max-width:none;height:clamp(min(480px,48.3vw),40vw,960px)}
+  .home-panels .ap,.home-panels .ap.on{flex:1 1 0}
   .home-panels .ap-bg::after{background:linear-gradient(180deg,rgba(14,46,70,.3) 0%,rgba(14,46,70,0) 24%,rgba(14,46,70,0) 62%,rgba(14,46,70,.5) 100%)}
 }
 /* phone: the whole picture first, then the four rows */
@@ -987,6 +987,23 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
   .home-panels .ap-bg{position:relative;inset:auto}
   .home-panels .ap-bg .img-n,.home-panels .ap-bg img{height:auto}
   .home-panels .ap-bg::after{display:none}
-  .home-panels .ap-back .ap-top{grid-column:1/-1}
 }
-@media (min-width:901px) and (max-width:1240px){.home-panels .ap-back{gap:10px;padding:22px 20px 20px}.home-panels .ap-art{height:32%}}
+/* backs: clear, so the home picture stays in view; .ap-scene holds only what stands above the water and sits exactly on the picture */
+.home-panels .ap-back{background:linear-gradient(180deg,rgba(14,46,70,0) 58%,rgba(14,46,70,.22) 100%);justify-content:space-between;gap:0;padding:34px 22px 28px;overflow:hidden}
+.ap-scene{position:absolute;left:0;bottom:0;width:100%;height:auto;max-width:none;z-index:0}.home-panels .ap-back>:not(.ap-scene){position:relative;z-index:1}
+.home-panels .ap-back .ap-no{font-size:1.9rem;opacity:.95}
+.home-panels .ap-back .ap-txt{gap:6px;margin-top:0;text-shadow:0 1px 8px rgba(0,25,45,.55)}
+.home-panels .ap-back .ap-bn{font-size:clamp(2.2rem,3.4vw,3.4rem);margin:0}
+.home-panels .ap-auto .ap-face{transform:rotateY(180deg)}
+.home-panels .ap-auto .is-on{transform:none;transition:transform .9s cubic-bezier(.3,.85,.3,1)}
+.home-panels .ap-auto .is-off{transform:rotateY(-180deg);transition:transform .9s cubic-bezier(.3,.85,.3,1)}
+@media (min-width:901px) and (max-width:1300px){.home-panels .ap-face{padding:22px 14px 16px!important}.home-panels .ap-foot b,.home-panels .ap-txt b{font-size:.98rem}.home-panels .ap-txt>span:not(.ap-bn){font-size:.82rem;line-height:1.4}.home-panels .ap-ic{width:36px;height:36px;margin-bottom:8px}}
+@media (max-width:900px){
+  .home-panels .ap-back{display:none}
+  .home-panels .ap-auto .is-on{display:flex;transform:none;background:none;justify-content:flex-start;padding:16px 18px}
+  .home-panels .ap-auto .is-off{display:none}
+  .home-panels .ap-auto .ap-no{font-size:1.3rem;min-width:2.2em}.home-panels .ap-auto .ap-txt i{display:none}
+  .home-panels .ap.on .ap-front{display:flex}.home-panels .ap:not(.ap-auto).on .ap-back{display:none}
+}
+@media (min-width:1301px) and (max-width:1560px){.home-panels .ap-txt b{font-size:1rem}}
+@media (min-width:901px) and (max-width:1300px){.home-panels .ap:not(.ap-auto) .ap-back{background:linear-gradient(180deg,rgba(14,46,70,0) 50%,rgba(14,46,70,.5) 72%,rgba(14,46,70,.55) 100%)}}

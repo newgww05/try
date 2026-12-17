@@ -210,7 +210,7 @@ document.querySelectorAll('.size-finder').forEach(function (sf) {
 });
 
 // Applications: the panel under the pointer (or keyboard focus) becomes the active one
-document.querySelectorAll('.ap-row').forEach(function (row) {
+document.querySelectorAll('.ap-row:not(.ap5)').forEach(function (row) {
   var ps = [].slice.call(row.querySelectorAll('.ap'));
   ps.forEach(function (a) {
     ['mouseenter', 'focus'].forEach(function (e) { a.addEventListener(e, function () { ps.forEach(function (x) { x.classList.toggle('on', x === a); }); }); });
@@ -233,3 +233,25 @@ document.querySelectorAll('.sx-in').forEach(function (row) {
   var on = row.querySelector('a.on'); if (!on) return;
   row.scrollLeft = on.offsetLeft - (row.clientWidth - on.offsetWidth) / 2;
 });
+
+/* home picture, five equal panels: the first turns by itself every 5 s and shows the five contents in turn, the others turn under the pointer */
+(function () {
+  var row = document.querySelector('.ap5'); if (!row) return;
+  var wide = window.matchMedia('(min-width:901px)');
+  row.querySelectorAll('.ap:not(.ap-auto)').forEach(function (a) {
+    ['mouseenter', 'focus'].forEach(function (e) { a.addEventListener(e, function () { a.classList.add('on'); }); });
+    ['mouseleave', 'blur'].forEach(function (e) { a.addEventListener(e, function () { a.classList.remove('on'); }); });
+  });
+  var auto = row.querySelector('.ap-auto'), faces = [].slice.call(auto.querySelectorAll('.ap-face')), i = 0, held = false;
+  auto.addEventListener('mouseenter', function () { held = true; }); auto.addEventListener('mouseleave', function () { held = false; });
+  auto.addEventListener('focus', function () { held = true; }); auto.addEventListener('blur', function () { held = false; });
+  function show(n) {
+    faces.forEach(function (f, k) { f.classList.remove('is-off'); if (k === i) { f.classList.remove('is-on'); f.classList.add('is-off'); } });
+    i = n; faces[i].classList.add('is-on'); auto.setAttribute('href', faces[i].getAttribute('data-href'));
+  }
+  setInterval(function () {
+    if (!wide.matches) { if (i) show(0); return; }
+    if (held || document.hidden) return;
+    show((i + 1) % faces.length);
+  }, 5000);
+})();
