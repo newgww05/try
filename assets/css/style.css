@@ -973,3 +973,20 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
   header.site .btn-primary.hd{padding:12px 20px}
 }
 @media (min-width:1181px){html[lang=de] header.site .btn-primary.hd,html[lang=fr] header.site .btn-primary.hd{display:inline-flex}}
+
+/* ---------- Home picture: full width, bottom edge always shown (the pad arches over the water like a bridge); only the top is cropped ---------- */
+.home-panels .ap-bg .img-n{height:100%}
+.home-panels .ap-bg img{object-position:center bottom}
+@media (min-width:901px){
+  .home-panels .ap-row{max-width:none;height:clamp(480px,40vw,960px)}
+  .home-panels .ap.on{flex-grow:1.72}
+  .home-panels .ap-bg::after{background:linear-gradient(180deg,rgba(14,46,70,.3) 0%,rgba(14,46,70,0) 24%,rgba(14,46,70,0) 62%,rgba(14,46,70,.5) 100%)}
+}
+/* phone: the whole picture first, then the four rows */
+@media (max-width:900px){
+  .home-panels .ap-bg{position:relative;inset:auto}
+  .home-panels .ap-bg .img-n,.home-panels .ap-bg img{height:auto}
+  .home-panels .ap-bg::after{display:none}
+  .home-panels .ap-back .ap-top{grid-column:1/-1}
+}
+@media (min-width:901px) and (max-width:1240px){.home-panels .ap-back{gap:10px;padding:22px 20px 20px}.home-panels .ap-art{height:32%}}
