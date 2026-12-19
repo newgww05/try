@@ -1009,3 +1009,9 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .hh-cap .hh-title{font-family:var(--serif);font-weight:500;color:var(--ink);line-height:1.18;letter-spacing:-.01em;margin:0 0 10px;font-size:clamp(1.7rem,3vw,2.5rem)}
 html[lang=ja] .hh-cap .hh-title,html[lang=zh] .hh-cap .hh-title{font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.3;letter-spacing:.01em}
 @media (min-width:641px) and (max-width:1300px){html[lang=de] .home-word .hw-main{font-size:4.4vw}}
+/* size finder, wide screens: the bed figure about 40% bigger (340 → 476 px column) and always fully in view while the table scrolls */
+@media (min-width:1021px){
+  .sf-body{grid-template-columns:minmax(0,clamp(340px,34vw,476px)) minmax(0,1fr)}
+  .sf-room{width:min(100%,calc((100vh - var(--nav) - var(--slim) - 46px - 36px - 8.2rem) * 240 / 224));margin:0 auto}
+  .sf-now b{font-size:1.5rem}
+}
