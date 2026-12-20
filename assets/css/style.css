@@ -1015,3 +1015,5 @@ html[lang=ja] .hh-cap .hh-title,html[lang=zh] .hh-cap .hh-title{font-size:clamp(
   .sf-room{width:min(100%,calc((100vh - var(--nav) - var(--slim) - 46px - 36px - 8.2rem) * 240 / 224));margin:0 auto}
   .sf-now b{font-size:1.5rem}
 }
+/* white page (2026-12-19): picture frames carry no shadow, so white-backed pictures have no visible edge */
+.split-media.contain img,.gal figure,.r-media figure{box-shadow:none}
