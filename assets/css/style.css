@@ -1017,3 +1017,8 @@ html[lang=ja] .hh-cap .hh-title,html[lang=zh] .hh-cap .hh-title{font-size:clamp(
 }
 /* white page (2026-12-19): picture frames carry no shadow, so white-backed pictures have no visible edge */
 .split-media.contain img,.gal figure,.r-media figure{box-shadow:none}
+/* white-backed product pictures (img.cut, marked at build time): whole picture, no frame, no shadow */
+img.cut{object-fit:contain!important;background:#fff!important;box-shadow:none!important}
+.page-hero .media:has(img.cut){box-shadow:none;background:#fff;border-radius:0}
+.split-media:has(img.cut) img{border-radius:0}
+.pr-cell figure{box-shadow:none}
