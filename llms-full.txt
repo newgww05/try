@@ -2686,37 +2686,37 @@ Pads per bag
 501003
 Cotton surface · TPU backing
 18 × 24 in (46 × 61 cm)
-5
+4
 ≈ 400 ml
 3
 501004
 Cotton surface · TPU backing
 34 × 36 in (86 × 91 cm)
-4
+3
 ≈ 1,650 ml
 2
 501005
 Cotton surface · TPU backing
 34 × 36 in (86 × 91 cm)
-4
+3
 ≈ 1,650 ml
 4
 501007
 Cotton surface · TPU backing
 34 × 52 in (86 × 132 cm)
-4
+3
 ≈ 2,400 ml
 1
 501008
 Cotton surface · TPU backing
 34 × 52 in (86 × 132 cm)
-4
+3
 ≈ 2,400 ml
 2
 501010
 Cotton surface · TPU backing
 34 × 76 in (86 × 193 cm)
-4
+3
 ≈ 3,500 ml
 1
 502 series
@@ -2778,7 +2778,7 @@ Cotton surface · TPU backing, with wings
 34 × 36 in (86 × 91 cm)
 2, each 18 × 34 in (46 × 86 cm)
 –
-4
+3
 ≈ 1,650 ml
 2
 505009
@@ -2786,7 +2786,7 @@ Cotton surface · TPU backing, with wings
 34 × 52 in (86 × 132 cm)
 2, each 18 × 34 in (46 × 86 cm)
 –
-4
+3
 ≈ 2,400 ml
 2
 505010
@@ -2810,7 +2810,7 @@ Mint pad with wings, 6 handles
 75 × 33 in (190 × 85 cm) overall; center panel 35 × 33 in (90 × 85 cm)
 20 in (50 cm) each side, white
 6 loops: three on each side
-4
+3
 –
 –
 505013
@@ -2818,7 +2818,7 @@ Green pad with wings, 8 handles
 75 × 33 in (190 × 85 cm) overall; center panel 35 × 33 in (90 × 85 cm)
 20 in (50 cm) each side, white
 8 open loops: four on each side
-4
+3
 –
 –
 506 series
@@ -3139,32 +3139,32 @@ Absorbs
 Pads per bag
 501003
 18 × 24 in (46 × 61 cm)
-5
+4
 ≈ 400 ml
 3
 501004
 34 × 36 in (86 × 91 cm)
-4
+3
 ≈ 1,650 ml
 2
 501005
 34 × 36 in (86 × 91 cm)
-4
+3
 ≈ 1,650 ml
 4
 501007
 34 × 52 in (86 × 132 cm)
-4
+3
 ≈ 2,400 ml
 1
 501008
 34 × 52 in (86 × 132 cm)
-4
+3
 ≈ 2,400 ml
 2
 501010
 34 × 76 in (86 × 193 cm)
-4
+3
 ≈ 3,500 ml
 1
 Gallery
@@ -3536,14 +3536,14 @@ Pads per bag
 Cotton surface · TPU backing, with wings
 34 × 36 in (86 × 91 cm)
 2, each 18 × 34 in (46 × 86 cm)
-4
+3
 ≈ 1,650 ml
 2
 505009
 Cotton surface · TPU backing, with wings
 34 × 52 in (86 × 132 cm)
 2, each 18 × 34 in (46 × 86 cm)
-4
+3
 ≈ 2,400 ml
 2
 505010
