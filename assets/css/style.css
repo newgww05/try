@@ -949,6 +949,7 @@ body.plum footer.site{background:#24191C;color:#C09A9A}
 .sp-note{margin:8px 0 0;font-size:.82rem;line-height:1.55;color:var(--ink-3)}
 .spec-t tr:last-child>th,.spec-t tr:last-child>td{border-bottom:1px solid rgba(0,0,0,.08)}
 .lay-list .lay-x::before{content:"+";background:#fff;color:var(--primary,#2F6E9E);border:1.5px solid currentColor}
+.lay-wash{margin:14px 0 0;padding:10px 14px;border-radius:8px;background:#EEF5FA;color:var(--primary,#2F6E9E);font-weight:600;font-size:.94rem}
 
 /* ---------- Wide navigation bar (desktop): logo and menu far left, contact and language far right ---------- */
 @media (min-width:1021px){
